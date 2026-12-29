@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Archipelagos — Sobrevivência Pirata</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="brand"><span>ARCHIPELAGOS</span><small>O COBRE-VENTOS</small></div>
+    <div class="bars">
+      <div class="bar"><span class="icon">❤</span><div><i id="healthFill"></i></div><b id="healthText">100</b></div>
+      <div class="bar"><span class="icon">●</span><div><i id="hungerFill"></i></div><b id="hungerText">100</b></div>
+      <div class="bar"><span class="icon">◆</span><div><i id="thirstFill"></i></div><b id="thirstText">100</b></div>
+    </div>
+    <button id="craftBtn" class="round-btn" title="Inventário e construção">⚒</button>
+  </div>
+
+  <div id="location"><b>ILHA DO BRUM</b><span>ENTRADA NORTE</span></div>
+  <div id="quest"><div class="quest-head"><span>OBJETIVO ATIVO</span><b>01</b></div><h3>Sobrevivência</h3><p id="questText">Colete madeira e pedras para preparar sua primeira base.</p></div>
+  <div id="toast"></div>
+  <div id="crosshair"></div>
+
+  <aside id="panel">
+    <header><div><small>MOCHILA</small><h2>Fabricação</h2></div><button id="closePanel">×</button></header>
+    <div id="resources"></div>
+    <h3 class="section-title">PROJETOS</h3>
+    <div id="recipes"></div>
+  </aside>
+
+  <div id="interaction"><span>E</span><b id="interactionText">Coletar</b></div>
+  <div id="touchControls">
+    <div id="joystick"><div id="stick"></div></div>
+    <div class="touch-actions"><button id="touchInteract">E</button><button id="touchAttack">⚔</button></div>
+  </div>
+
+  <div id="death">
+    <div><small>VOCÊ FOI DERROTADO</small><h1>O mar reclama<br>seus náufragos.</h1><button id="restart">VOLTAR À ILHA</button></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
